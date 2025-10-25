@@ -1,0 +1,5 @@
+{
+  "name": "SABER KALLEL",
+  "description": "Application de facturation pour SABER KALLEL. Génère des descriptions d'articles et des notes personnalisées à l'aide de l'IA.",
+  "requestFramePermissions": []
+}
